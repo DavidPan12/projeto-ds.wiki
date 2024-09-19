@@ -1,4 +1,4 @@
-![a](file:///C:/Des%20de%20sis%202/tg3.jpg)## **Especificação de Requisitos**
+## **Especificação de Requisitos**
 
 ### **1. Requisitos Funcionais**
 
