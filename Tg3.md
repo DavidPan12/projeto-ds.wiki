@@ -33,3 +33,7 @@ Definem as regras de comportamento e restrições para o sistema de comunicaçã
 | RB01 | Apenas jogadores com 13 anos ou mais podem registrar e criar contas. |
 | RB02 | Os jogadores só podem participar de eventos relacionados aos jogos preferidos listados em seus perfis. |
 | RB03 | Os administradores devem ser capazes de configurar as regras de moderação do conteúdo das conversas para garantir o cumprimento das normas da comunidade. |
+
+
+
+![tg3](https://github.com/user-attachments/assets/4e24e4e1-9e7c-42aa-a3fa-815791d19827)
